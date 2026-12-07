@@ -1,0 +1,8 @@
+Package: jarvis-netwatch
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3
+Maintainer: Ibrahim Khan
+Description: J.A.R.V.I.S network connection and IP monitor
